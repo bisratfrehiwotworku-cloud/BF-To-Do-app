@@ -1,0 +1,94 @@
+/* 1. Replace Flexbox 'gap' with classic margins */
+.op > * {
+  margin-bottom: 20px;
+}
+.op > *:last-child {
+  margin-bottom: 0;
+}
+
+.opin > * {
+  margin-bottom: 5px;
+}
+.opin > *:last-child {
+  margin-bottom: 0;
+}
+
+.smoke > * {
+  margin-right: 1px;
+}
+.smoke > *:last-child {
+  margin-right: 0;
+}
+
+.bhead > * {
+  margin-right: 10px;
+}
+.bhead > *:last-child {
+  margin-right: 0;
+}
+
+#item-row > * {
+  margin-right: 5px;
+}
+#item-row > *:last-child {
+  margin-right: 0;
+}
+
+.bo > * {
+  margin-bottom: 3px;
+}
+.bo > *:last-child {
+  margin-bottom: 0;
+}
+
+/* 2. Replace CSS Grid & place-items with Flexbox for older browsers */
+.tboxin {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.user {
+  display: block;
+  background-color: #122C18;
+}
+
+/* 3. Solid/semi-transparent fallbacks where backdrop-filter isn't supported */
+#btn {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+#two #box {
+  background-color: rgba(0, 0, 0, 0.25);
+  box-shadow: 1px 3px 10px red;
+}
+
+/* 4. Standard 6-digit hex colors (older devices ignore 8-digit hex codes) */
+body {
+  background-image: -webkit-linear-gradient(top, #011D02 5%, #09A70D, #84BD85, #BDD8B1);
+  background-image: linear-gradient(to bottom, #011D02 5%, #09A70D, #84BD85, #BDD8B1);
+}
+
+.op, .opin, .options, .menuu {
+  color: #6D0B81;
+}
+
+.continue {
+  color: #122C18;
+}
+
+/* 5. Adjust gap margins on larger screens */
+@media (min-width: 480px) {
+  .opin > * {
+    margin-bottom: 25px;
+  }
+  .opin > *:last-child {
+    margin-bottom: 0;
+  }
+}
