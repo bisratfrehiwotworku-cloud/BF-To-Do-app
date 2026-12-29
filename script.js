@@ -782,7 +782,7 @@ applyTheme();
 //localStorage.clear()
 // Create a visual install button on the screen dynamically
 const installBtn = document.createElement('button');
-installBtn.innerText = '📲 Install BF To-Do App';
+installBtn.innerText = '📲 Install Task TickPad App';
 installBtn.style.position = 'fixed';
 installBtn.style.bottom = '20px';
 installBtn.style.left = '50%';
