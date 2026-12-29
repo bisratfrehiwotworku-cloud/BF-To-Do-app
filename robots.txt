@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://bf-to-do-app.vercel.app/sitemap.xml
+Sitemap: https://task-tickpad.vercel.app/sitemap.xml
