@@ -1,6 +1,6 @@
 {
-  "name": "BF To-Do List",
-  "short_name": "BF To-Do",
+  "name": "Task TickPad",
+  "short_name": "TickPad",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#00ff00",
